@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Калькулятор — Семейный бюджет</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+
+<!-- Навигация назад на главную -->
+<header class="app-header">
+    <a href="index.html">← На главную</a>
+</header>
+
+<div class="container">
+    <h1>Семейный бюджет</h1>
+    <p class="subtitle">Добавляйте доходы и расходы — баланс обновится автоматически</p>
+
+    <!-- Ввод дохода -->
+    <h2 class="section-title">Добавить доход</h2>
+    <input type="text" id="incomeName" placeholder="Источник дохода (зарплата, подработка…)">
+    <input type="number" id="incomeAmount" placeholder="Сумма" min="1" step="1">
+    <button class="form-btn" data-add-income>Добавить доход</button>
+    <div class="list" id="incomeList"></div>
+
+    <!-- Ввод расхода -->
+    <h2 class="section-title">Добавить расход</h2>
+    <input type="text" id="expenseName" placeholder="Статья расхода (продукты, ЖКХ…)">
+    <input type="number" id="expenseAmount" placeholder="Сумма" min="1" step="1">
+    <button class="form-btn" data-add-expense>Добавить расход</button>
+    <div class="list" id="expenseList"></div>
+
+    <!-- Итоговый баланс -->
+    <div class="balance-card">
+        <div class="balance-row">
+            <div class="stat">
+                Доходы
+                <strong id="totalIncome">0 ₽</strong>
+            </div>
+            <div class="stat">
+                Расходы
+                <strong id="totalExpense">0 ₽</strong>
+            </div>
+        </div>
+        <div class="balance-total positive" id="balanceTotal">0 ₽</div>
+    </div>
+</div>
+
+<!-- Кнопка переключения темы (правый нижний угол) -->
+<button id="themeToggleBtn" class="theme-toggle" onclick="toggleTheme()" aria-label="Переключить тему">🌙</button>
+
+<script src="js/theme.js"></script>
+<script src="js/budget-app.js"></script>
+</body>
+</html>

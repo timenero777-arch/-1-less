@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Калькулятор семейного бюджета — учёт доходов и расходов в одном месте">
+    <title>Семейный бюджет — главная</title>
+    <link rel="stylesheet" href="css/common.css">
+    <link rel="stylesheet" href="css/landing.css">
+</head>
+<body>
+
+<!-- Шапка сайта -->
+<header class="landing-header">
+    <a href="index.html" class="logo">💰 Семейный бюджет</a>
+    <a href="app.html" class="btn btn-outline">Открыть калькулятор</a>
+</header>
+
+<!-- Приветственный блок (hero) -->
+<main>
+    <section class="hero">
+        <span class="hero-badge">Учебный проект · вайб-кодинг</span>
+        <h1>Управляйте семейным бюджетом просто и наглядно</h1>
+        <p>
+            Добавляйте доходы и расходы, следите за балансом и храните данные
+            прямо в браузере — без регистрации и сложных настроек.
+        </p>
+        <div class="hero-actions">
+            <a href="app.html" class="btn">Начать учёт</a>
+            <a href="#features" class="btn btn-outline">Узнать больше</a>
+        </div>
+    </section>
+
+    <!-- Блок возможностей -->
+    <section id="features" class="features">
+        <article class="feature-card">
+            <div class="feature-icon">📥</div>
+            <h3>Доходы</h3>
+            <p>Зарплата, подработка, возвраты — все источники в одном списке.</p>
+        </article>
+        <article class="feature-card">
+            <div class="feature-icon">📤</div>
+            <h3>Расходы</h3>
+            <p>Продукты, коммуналка, развлечения — видите, куда уходят деньги.</p>
+        </article>
+        <article class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3>Баланс</h3>
+            <p>Итоговая сумма считается автоматически после каждого изменения.</p>
+        </article>
+        <article class="feature-card">
+            <div class="feature-icon">💾</div>
+            <h3>Сохранение</h3>
+            <p>Данные остаются в браузере после перезагрузки страницы.</p>
+        </article>
+    </section>
+</main>
+
+<footer class="landing-footer">
+    <p>Калькулятор семейного бюджета · Урок 3 · Промптинг в вайб-кодинге</p>
+</footer>
+
+<!-- Кнопка переключения темы (правый нижний угол) -->
+<button id="themeToggleBtn" class="theme-toggle" onclick="toggleTheme()" aria-label="Переключить тему">🌙</button>
+
+<script src="js/theme.js"></script>
+</body>
+</html>
